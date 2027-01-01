@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+node_modules/
+dist/
+.env
+.neon
+
+# AI agent skills (auto-synced by `prisma skills sync`)
+/.agents/
+/.claude/
+/.cursor/
+/.devin/
