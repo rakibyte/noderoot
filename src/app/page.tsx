@@ -1,10 +1,11 @@
-import { Button } from "@/components/ui/button";
 
+import db from "@/lib/db";
 
-const page = () => {
+const page = async () => {
+    const users = await db.orm.public.User.all();
     return (
         <div className="min-h-screen min-w-screen flex items-center justify-center">
-            <Button>CLICK ME</Button>
+            {JSON.stringify(users)}
         </div>
     );
 };
